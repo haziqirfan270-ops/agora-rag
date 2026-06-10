@@ -1,0 +1,15 @@
+# Core retrieval stack
+sentence-transformers>=2.6.0   # local embedding models (bge / MiniLM)
+faiss-cpu>=1.7.4               # dense vector index (exact search)
+rank-bm25>=0.2.2              # sparse keyword index (BM25Okapi)
+numpy>=1.24
+
+# LLM clients (only the one you use is required at runtime)
+transformers>=4.44           # local generation provider (LLM_PROVIDER=local), free
+anthropic>=0.39.0            # API generation provider (LLM_PROVIDER=anthropic)
+# openai>=1.0                # uncomment if using LLM_PROVIDER=openai
+
+# CLI + config
+click>=8.1                   # ergonomic CLI for `ingest` / `query`
+python-dotenv>=1.0           # load API keys from a .env file
+PyYAML>=6.0                  # eval question set

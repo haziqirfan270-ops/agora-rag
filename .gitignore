@@ -1,0 +1,23 @@
+# Never commit the corpus or built indexes (assessment constraint: no large data)
+data/
+agora/
+*.faiss
+*.pkl
+
+# Secrets
+.env
+
+# Personal study notes, not part of the submission
+docs/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/

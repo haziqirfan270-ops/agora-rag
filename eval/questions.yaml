@@ -1,0 +1,60 @@
+# Retrieval eval set. Each item: a question and what a relevant chunk must
+# satisfy. `doc_contains` matches a substring of the source document's official
+# name; `text_contains` matches inside the chunk text. All keys given must hold
+# on the SAME chunk for it to count as relevant.
+
+- question: What obligations do providers of high-risk AI systems have?
+  doc_contains: 2024/1689
+
+- question: How are general-purpose AI models regulated?
+  doc_contains: 2024/1689
+  text_contains: general-purpose AI
+
+- question: When is real-time remote biometric identification in public spaces allowed?
+  doc_contains: 2024/1689
+  text_contains: biometric
+
+- question: What is a fundamental rights impact assessment?
+  doc_contains: 2024/1689
+  text_contains: fundamental rights
+
+- question: What is the National Artificial Intelligence Research Resource?
+  doc_contains: Creating Resources for Every American
+
+- question: What IT infrastructure plan must the Secretary of Defense develop for AI?
+  doc_contains: Section 1531
+  text_contains: Secretary of Defense
+
+- question: What protections does the AI Bill of Rights provide against algorithmic discrimination?
+  doc_contains: Blueprint for an AI Bill of Rights
+
+- question: What does the executive order require for safe and trustworthy AI development?
+  doc_contains: Executive Order
+
+- question: How does China regulate deep synthesis and deepfake technology?
+  doc_contains: Deep Synthesis
+
+- question: What are the goals of the national AI research and development strategic plan?
+  doc_contains: National Artificial Intelligence Research and Development Strategic Plan
+
+# --- Lexical queries: hinge on exact tokens (statute/article numbers, acronyms)
+# that dense embeddings tend to blur. These exercise the keyword/hybrid side.
+- question: What does SEC. 1531 of the NDAA require regarding AI infrastructure?
+  doc_contains: Section 1531
+  text_contains: "1531"
+
+- question: What is the NAIRR task force responsible for?
+  doc_contains: Creating Resources for Every American
+  text_contains: NAIRR
+
+- question: What transparency obligations does Article 50 impose?
+  doc_contains: 2024/1689
+  text_contains: Article 50
+
+- question: What are the labeling requirements for deep synthesis information services?
+  doc_contains: Deep Synthesis
+  text_contains: deep synthesis
+
+- question: What does the Blueprint say about notice and explanation?
+  doc_contains: Blueprint for an AI Bill of Rights
+  text_contains: notice
